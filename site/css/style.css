@@ -37,13 +37,16 @@
 
 /* Reveal the courier annotations as each story step becomes active. */
 .courier-picture .callout{opacity:0;visibility:hidden;filter:blur(3px);transition:none}
-.courier-picture[data-revealed] .callout{opacity:1;visibility:visible;filter:blur(0);transition:opacity .42s ease var(--reveal-delay),filter .42s ease var(--reveal-delay),transform .5s ease,background-color .25s ease}
+.courier-picture[data-revealed] .callout{opacity:1;visibility:visible;filter:blur(0);transition:opacity var(--reveal-duration,.42s) ease var(--reveal-delay),filter var(--reveal-duration,.42s) ease var(--reveal-delay),transform .5s ease,background-color .25s ease}
 .courier-picture .comm{--reveal-delay:.4s}
 .courier-picture .order{--reveal-delay:.85s}
 .courier-picture .route{--reveal-delay:1.3s}
-.courier-picture[data-state="control"] .comm{--reveal-delay:1s}
-.courier-picture[data-state="control"] .order{--reveal-delay:1.45s}
-.courier-picture[data-state="control"] .route{--reveal-delay:1.9s}
+.courier-picture[data-state="control"] .callout{--reveal-duration:.65s}
+.courier-picture[data-state="control"] .comm{--reveal-delay:.6s}
+.courier-picture[data-state="control"] .order{--reveal-delay:1.3s}
+.courier-picture[data-state="control"] .route{--reveal-delay:2s}
+.courier-story .steps{padding-bottom:70svh}
+@media print{.courier-story .steps{padding-bottom:0}}
 .big-number .number-label{display:inline-block;font:400 clamp(12px,1.3vw,17px)/1.22 var(--sans);letter-spacing:normal;color:var(--ink);margin-left:8px;vertical-align:baseline}
 @media(max-width:650px){.big-number .number-label{font-size:10px;margin-left:4px}}
 .map-heading.europe-heading{display:flex}
@@ -53,3 +56,4 @@
 .waffle-key{gap:8px;flex-wrap:wrap}
 .waffle-key span{transition:opacity .35s ease}
 .waffle-stage[data-state="all"] .waffle-key span:nth-child(n+2),.waffle-stage[data-state="province"] .waffle-key span:nth-child(3){opacity:.35}
+@media(min-width:651px){.waffle-story .step[data-scene="province"]{justify-content:flex-start;padding-top:clamp(140px,18vh,300px)}}

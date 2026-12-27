@@ -181,5 +181,3 @@ Visual identity reference: Morcuende, A., & Lloberas, D. (2022). Retail apocalyp
 - The Pudding, https://pudding.cool/2018/03/neighborhoods/
 - Voilà, https://demo.chezvoila.com/eig/statelevel/final_static_demo/
 - The Conversation, https://stories.theconversation.com/the-science-of-beautiful-buildings/
-
-Photographic credits, reproduction rights and final scholarly page references remain to be confirmed.

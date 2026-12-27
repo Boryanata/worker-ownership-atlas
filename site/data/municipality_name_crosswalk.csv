@@ -1,0 +1,452 @@
+municipi,comarca_register,municipality_code,municipality,comarca_official,manual_alias,comarca_differs
+Sabadell,Vallès Occidental,081878,Sabadell,Vallès Occidental,False,False
+Barcelona,Barcelonès,080193,Barcelona,Barcelonès,False,False
+Reus,Baix Camp,431233,Reus,Baix Camp,False,False
+Deltebre,Baix Ebre,439018,Deltebre,Baix Ebre,False,False
+Sant Adrià De Besòs,Barcelonès,081944,Sant Adrià de Besòs,Barcelonès,False,False
+Santa Coloma De Gramenet,Barcelonès,082457,Santa Coloma de Gramenet,Barcelonès,False,False
+Rubí,Vallès Occidental,081846,Rubí,Vallès Occidental,False,False
+Vilanova I La Geltrú,Garraf,083073,Vilanova i la Geltrú,Garraf,False,False
+Sant Cugat Del Vallès,Vallès Occidental,082055,Sant Cugat del Vallès,Vallès Occidental,False,False
+Santa Margarida De Montbui,Anoia,082508,Santa Margarida de Montbui,Anoia,False,False
+Amposta,Montsià,430141,Amposta,Montsià,False,False
+Bellpuig,Urgell,250501,Bellpuig,Urgell,False,False
+Mollet Del Vallès,Vallès Oriental,081249,Mollet del Vallès,Vallès Oriental,False,False
+Cervelló,Baix Llobregat,080689,Cervelló,Baix Llobregat,False,False
+Santa Susanna,Maresme,082613,Santa Susanna,Maresme,False,False
+Lleida,Segrià,251207,Lleida,Segrià,False,False
+Llinars Del Vallès,Vallès Oriental,081069,Llinars del Vallès,Vallès Oriental,False,False
+Castellar Del Vallès,Vallès Occidental,080517,Castellar del Vallès,Vallès Occidental,False,False
+Girona,Gironès,170792,Girona,Gironès,False,False
+"Poal, El",Pla d'Urgell,251689,"Poal, el",Pla d'Urgell,False,False
+"Fuliola, La",Urgell,250962,"Fuliola, la",Urgell,False,False
+"Hospitalet De Llobregat, L'",Barcelonès,081017,"Hospitalet de Llobregat, l'",Barcelonès,False,False
+Sant Joan Despí,Baix Llobregat,082172,Sant Joan Despí,Baix Llobregat,False,False
+Guardiola De Berguedà,Berguedà,080996,Guardiola de Berguedà,Berguedà,False,False
+Badalona,Barcelonès,080155,Badalona,Barcelonès,False,False
+Vic,Osona,082981,Vic,Osona,False,False
+Sant Joan De Les Abadesses,Ripollès,171674,Sant Joan de les Abadesses,Ripollès,False,False
+Sallent,Bages,081918,Sallent,Bages,False,False
+Sant Pol De Mar,Maresme,082359,Sant Pol de Mar,Maresme,False,False
+"Planes D'Hostoles, Les",Garrotxa,171334,"Planes d'Hostoles, les",Garrotxa,False,False
+Sarrià De Ter,Gironès,171864,Sarrià de Ter,Gironès,False,False
+Balaguer,Noguera,250404,Balaguer,Noguera,False,False
+Olesa De Bonesvalls,Alt Penedès,081461,Olesa de Bonesvalls,Alt Penedès,False,False
+Santa Coloma De Farners,Selva,171805,Santa Coloma de Farners,Selva,False,False
+"Brull, El",Osona,080266,"Brull, el",Osona,False,False
+Cambrils,Baix Camp,430385,Cambrils,Baix Camp,False,False
+Vilassar De Mar,Maresme,082191,Vilassar de Mar,Maresme,False,False
+Ulldemolins,Priorat,431573,Ulldemolins,Priorat,False,False
+Calldetenes,Osona,080370,Calldetenes,Osona,False,False
+Blanes,Selva,170237,Blanes,Selva,False,False
+Palafrugell,Baix Empordà,171175,Palafrugell,Baix Empordà,False,False
+Mataró,Maresme,081213,Mataró,Maresme,False,False
+Manresa,Bages,081136,Manresa,Bages,False,False
+"Vendrell, El",Baix Penedès,431634,"Vendrell, el",Baix Penedès,False,False
+Barberà Del Vallès,Vallès Occidental,082520,Barberà del Vallès,Vallès Occidental,False,False
+"Ametlla Del Vallès, L'",Vallès Oriental,080057,"Ametlla del Vallès, l'",Vallès Oriental,False,False
+Vilafranca Del Penedès,Alt Penedès,083054,Vilafranca del Penedès,Alt Penedès,False,False
+Sant Feliu De Codines,Vallès Oriental,082107,Sant Feliu de Codines,Vallès Oriental,False,False
+Banyoles,Pla de l'Estany,170157,Banyoles,Pla de l'Estany,False,False
+Bescanó,Gironès,170209,Bescanó,Gironès,False,False
+Bigues I Riells,Vallès Oriental,080235,Bigues i Riells del Fai,Vallès Oriental,True,False
+Berga,Berguedà,080229,Berga,Berguedà,False,False
+Esparreguera,Baix Llobregat,080765,Esparreguera,Baix Llobregat,False,False
+Terrassa,Vallès Occidental,082798,Terrassa,Vallès Occidental,False,False
+Arenys De Mar,Maresme,080060,Arenys de Mar,Maresme,False,False
+Sant Martí D'Albars,Osona,082251,Sant Martí d'Albars,Lluçanès,False,True
+Sant Andreu De La Barca,Baix Llobregat,081960,Sant Andreu de la Barca,Baix Llobregat,False,False
+Lliçà D'Amunt,Vallès Oriental,081075,Lliçà d'Amunt,Vallès Oriental,False,False
+Soses,Segrià,252108,Soses,Segrià,False,False
+Sitges,Garraf,082704,Sitges,Garraf,False,False
+Sant Pere De Ribes,Garraf,082310,Sant Pere de Ribes,Garraf,False,False
+Espinelves,Osona,170638,Espinelves,Osona,False,False
+Tortosa,Baix Ebre,431554,Tortosa,Baix Ebre,False,False
+Ulldecona,Montsià,431567,Ulldecona,Montsià,False,False
+Vallirana,Baix Llobregat,082956,Vallirana,Baix Llobregat,False,False
+Cornellà De Llobregat,Baix Llobregat,080734,Cornellà de Llobregat,Baix Llobregat,False,False
+Castelldefels,Baix Llobregat,080569,Castelldefels,Baix Llobregat,False,False
+Batea,Terra Alta,430228,Batea,Terra Alta,False,False
+Altafulla,Tarragonès,430120,Altafulla,Tarragonès,False,False
+Cervera,Segarra,250729,Cervera,Segarra,False,False
+Santa Perpètua De Mogoda,Vallès Occidental,082606,Santa Perpètua de Mogoda,Vallès Occidental,False,False
+Olot,Garrotxa,171143,Olot,Garrotxa,False,False
+Palau-Solità I Plegamans,Vallès Occidental,081568,Palau-solità i Plegamans,Vallès Occidental,False,False
+Sant Vicenç De Torelló,Osona,082652,Sant Vicenç de Torelló,Osona,False,False
+Móra D'Ebre,Ribera d'Ebre,430939,Móra d'Ebre,Ribera d'Ebre,False,False
+Torroella De Montgrí,Baix Empordà,171997,Torroella de Montgrí,Baix Empordà,False,False
+Lloret De Mar,Selva,170950,Lloret de Mar,Selva,False,False
+Alcarràs,Segrià,250117,Alcarràs,Segrià,False,False
+Agramunt,Urgell,250030,Agramunt,Urgell,False,False
+Baix Pallars,Pallars Sobirà,250390,Baix Pallars,Pallars Sobirà,False,False
+Granollers,Vallès Oriental,080961,Granollers,Vallès Oriental,False,False
+Vallbona De Les Monges,Urgell,252385,Vallbona de les Monges,Urgell,False,False
+Olius,Solsonès,251517,Olius,Solsonès,False,False
+Garcia,Ribera d'Ebre,430653,Garcia,Ribera d'Ebre,False,False
+Avinyó,Bages,080121,Avinyó,Bages,False,False
+Llorenç Del Penedès,Baix Penedès,430748,Llorenç del Penedès,Baix Penedès,False,False
+Vila-Seca,Tarragonès,431711,Vila-seca,Tarragonès,False,False
+Castellserà,Urgell,250707,Castellserà,Urgell,False,False
+Olvan,Berguedà,081445,Olvan,Berguedà,False,False
+Viladecavalls,Vallès Occidental,083008,Viladecavalls,Vallès Occidental,False,False
+"Sénia, La",Montsià,430445,"Sénia, la",Montsià,False,False
+Cardedeu,Vallès Oriental,080462,Cardedeu,Vallès Oriental,False,False
+Cabanelles,Alt Empordà,170314,Cabanelles,Alt Empordà,False,False
+Ripollet,Vallès Occidental,081803,Ripollet,Vallès Occidental,False,False
+Olivella,Garraf,081483,Olivella,Garraf,False,False
+Manlleu,Osona,081120,Manlleu,Osona,False,False
+Sant Pere De Torelló,Osona,082331,Sant Pere de Torelló,Osona,False,False
+Sarroca De Lleida,Segrià,252000,Sarroca de Lleida,Segrià,False,False
+Mollerussa,Pla d'Urgell,251370,Mollerussa,Pla d'Urgell,False,False
+"Pla Del Penedès, El",Alt Penedès,081640,"Pla del Penedès, el",Alt Penedès,False,False
+Constantí,Tarragonès,430477,Constantí,Tarragonès,False,False
+Gavà,Baix Llobregat,080898,Gavà,Baix Llobregat,False,False
+Planoles,Ripollès,171349,Planoles,Ripollès,False,False
+Olesa De Montserrat,Baix Llobregat,081477,Olesa de Montserrat,Baix Llobregat,False,False
+Castelldans,Garrigues,250674,Castelldans,Garrigues,False,False
+"Jonquera, La",Alt Empordà,170865,"Jonquera, la",Alt Empordà,False,False
+"Aldea, L'",Baix Ebre,439044,"Aldea, l'",Baix Ebre,False,False
+Montornès Del Vallès,Vallès Oriental,081363,Montornès del Vallès,Vallès Oriental,False,False
+Caldes De Montbui,Vallès Oriental,080333,Caldes de Montbui,Vallès Oriental,False,False
+Ponts,Noguera,251728,Ponts,Noguera,False,False
+Martorelles,Vallès Oriental,081154,Martorelles,Vallès Oriental,False,False
+Roda De Ter,Osona,081831,Roda de Ter,Osona,False,False
+Almenar,Segrià,250215,Almenar,Segrià,False,False
+Prats De Lluçanès,Osona,081712,Prats de Lluçanès,Lluçanès,False,True
+Santa Margarida I Els Monjos,Alt Penedès,082515,Santa Margarida i els Monjos,Alt Penedès,False,False
+Sant Climent De Llobregat,Baix Llobregat,082042,Sant Climent de Llobregat,Baix Llobregat,False,False
+Jorba,Anoia,081038,Jorba,Anoia,False,False
+Sant Fruitós De Bages,Bages,082135,Sant Fruitós de Bages,Bages,False,False
+"Bisbal D'Empordà, La",Baix Empordà,170221,"Bisbal d'Empordà, la",Baix Empordà,False,False
+Sant Just Desvern,Baix Llobregat,082212,Sant Just Desvern,Baix Llobregat,False,False
+"Palma D'Ebre, La",Ribera d'Ebre,430995,"Palma d'Ebre, la",Ribera d'Ebre,False,False
+Pineda De Mar,Maresme,081635,Pineda de Mar,Maresme,False,False
+Sant Jaume D'Enveja,Montsià,439023,Sant Jaume d'Enveja,Montsià,False,False
+Bellver De Cerdanya,Cerdanya,250518,Bellver de Cerdanya,Cerdanya,False,False
+Vallbona D'Anoia,Anoia,082922,Vallbona d'Anoia,Anoia,False,False
+Tiana,Maresme,082824,Tiana,Maresme,False,False
+Castell De Mur,Pallars Jussà,259046,Castell de Mur,Pallars Jussà,False,False
+"Cellera De Ter, La",Selva,171899,"Cellera de Ter, la",Selva,False,False
+Valls,Alt Camp,431613,Valls,Alt Camp,False,False
+Martorell,Baix Llobregat,081141,Martorell,Baix Llobregat,False,False
+Palamós,Baix Empordà,171181,Palamós i Sant Joan,Baix Empordà,True,False
+"Prat De Llobregat, El",Baix Llobregat,081691,"Prat de Llobregat, el",Baix Llobregat,False,False
+Marçà,Priorat,430764,Marçà,Priorat,False,False
+Cubelles,Garraf,080749,Cubelles,Garraf,False,False
+Esplugues De Llobregat,Baix Llobregat,080771,Esplugues de Llobregat,Baix Llobregat,False,False
+Calafell,Baix Penedès,430379,Calafell,Baix Penedès,False,False
+Gandesa,Terra Alta,430640,Gandesa,Terra Alta,False,False
+Almacelles,Segrià,250194,Almacelles,Segrià,False,False
+Sant Feliu De Llobregat,Baix Llobregat,082114,Sant Feliu de Llobregat,Baix Llobregat,False,False
+Sant Quirze Del Vallès,Vallès Occidental,082384,Sant Quirze del Vallès,Vallès Occidental,False,False
+Igualada,Anoia,081022,Igualada,Anoia,False,False
+Argelaguer,Garrotxa,170101,Argelaguer,Garrotxa,False,False
+Navarcles,Bages,081402,Navarcles,Bages,False,False
+Vilanova Del Camí,Anoia,083020,Vilanova del Camí,Anoia,False,False
+Oliana,Alt Urgell,251497,Oliana,Alt Urgell,False,False
+Riudellots De La Selva,Selva,171501,Riudellots de la Selva,Selva,False,False
+Sant Carles De La Ràpita,Montsià,431362,"Ràpita, la",Montsià,True,False
+Figueres,Alt Empordà,170669,Figueres,Alt Empordà,False,False
+Torrelles De Foix,Alt Penedès,082883,Torrelles de Foix,Alt Penedès,False,False
+Cerdanyola Del Vallès,Vallès Occidental,082665,Cerdanyola del Vallès,Vallès Occidental,False,False
+Llagostera,Gironès,170890,Llagostera,Gironès,False,False
+"Masnou, El",Maresme,081189,"Masnou, el",Maresme,False,False
+Montcada I Reixac,Vallès Occidental,081252,Montcada i Reixac,Vallès Occidental,False,False
+Mediona,Alt Penedès,081228,Mediona,Alt Penedès,False,False
+Viladecans,Baix Llobregat,083015,Viladecans,Baix Llobregat,False,False
+Arenys De Munt,Maresme,080076,Arenys de Munt,Maresme,False,False
+Cunit,Baix Penedès,430516,Cunit,Baix Penedès,False,False
+Montgat,Maresme,081265,Montgat,Maresme,False,False
+Tarragona,Tarragonès,431482,Tarragona,Tarragonès,False,False
+Bellcaire D'Urgell,Noguera,250479,Bellcaire d'Urgell,Noguera,False,False
+Ginestar,Ribera d'Ebre,430672,Ginestar,Ribera d'Ebre,False,False
+Alcanar,Montsià,430043,Alcanar,Montsià,False,False
+Solsona,Solsonès,252075,Solsona,Solsonès,False,False
+Salt,Gironès,171557,Salt,Gironès,False,False
+Cànoves I Samalús,Vallès Oriental,080425,Cànoves i Samalús,Vallès Oriental,False,False
+Riells I Viabrea,Selva,171463,Riells i Viabrea,Selva,False,False
+Miralcamp,Pla d'Urgell,251351,Miralcamp,Pla d'Urgell,False,False
+Cardona,Bages,080478,Cardona,Bages,False,False
+Vallfogona De Balaguer,Noguera,252402,Vallfogona de Balaguer,Noguera,False,False
+Bot,Terra Alta,430326,Bot,Terra Alta,False,False
+Tàrrega,Urgell,252173,Tàrrega,Urgell,False,False
+Òdena,Anoia,081430,Òdena,Anoia,False,False
+Cervià De Les Garrigues,Garrigues,250735,Cervià de les Garrigues,Garrigues,False,False
+Casserres,Berguedà,080497,Casserres,Berguedà,False,False
+Canyelles,Garraf,080431,Canyelles,Garraf,False,False
+Vilajuïga,Alt Empordà,172235,Vilajuïga,Alt Empordà,False,False
+"Palau D'Anglesola, El",Pla d'Urgell,251581,"Palau d'Anglesola, el",Pla d'Urgell,False,False
+Navàs,Bages,081419,Navàs,Bages,False,False
+Sentmenat,Vallès Occidental,082671,Sentmenat,Vallès Occidental,False,False
+Premià De Mar,Maresme,081727,Premià de Mar,Maresme,False,False
+Sant Salvador De Guardiola,Bages,080983,Sant Salvador de Guardiola,Bages,False,False
+Calella,Maresme,080351,Calella,Maresme,False,False
+Sant Boi De Llobregat,Baix Llobregat,082009,Sant Boi de Llobregat,Baix Llobregat,False,False
+Capellades,Anoia,080446,Capellades,Anoia,False,False
+Lles De Cerdanya,Cerdanya,251272,Lles de Cerdanya,Cerdanya,False,False
+Corbera D'Ebre,Terra Alta,430483,Corbera d'Ebre,Terra Alta,False,False
+Maspujols,Baix Camp,430810,Maspujols,Baix Camp,False,False
+Badia Del Vallès,Vallès Occidental,089045,Badia del Vallès,Vallès Occidental,False,False
+Campdevànol,Ripollès,170366,Campdevànol,Ripollès,False,False
+Térmens,Noguera,252206,Térmens,Noguera,False,False
+Artés,Bages,080109,Artés,Bages,False,False
+Torrelles De Llobregat,Baix Llobregat,082896,Torrelles de Llobregat,Baix Llobregat,False,False
+Argentona,Maresme,080095,Argentona,Maresme,False,False
+Ordis,Alt Empordà,171156,Ordis,Alt Empordà,False,False
+Castellnou De Bages,Bages,080620,Castellnou de Bages,Bages,False,False
+"Albagés, L'",Garrigues,250061,"Albagés, l'",Garrigues,False,False
+Balsareny,Bages,080180,Balsareny,Bages,False,False
+Torelló,Osona,082858,Torelló,Osona,False,False
+Sant Martí Sarroca,Alt Penedès,082270,Sant Martí Sarroca,Alt Penedès,False,False
+"Selva Del Camp, La",Baix Camp,431457,"Selva del Camp, la",Baix Camp,False,False
+Sant Vicenç De Montalt,Maresme,082649,Sant Vicenç de Montalt,Maresme,False,False
+Avià,Berguedà,080116,Avià,Berguedà,False,False
+Alella,Maresme,080039,Alella,Maresme,False,False
+"Franqueses Del Vallès, Les",Vallès Oriental,080863,"Franqueses del Vallès, les",Vallès Oriental,False,False
+Vacarisses,Vallès Occidental,082917,Vacarisses,Vallès Occidental,False,False
+Torrefarrera,Segrià,252287,Torrefarrera,Segrià,False,False
+Organyà,Alt Urgell,251556,Organyà,Alt Urgell,False,False
+Pallejà,Baix Llobregat,081574,Pallejà,Baix Llobregat,False,False
+Pau,Alt Empordà,171289,Pau,Alt Empordà,False,False
+Riner,Solsonès,251863,Riner,Solsonès,False,False
+Tremp,Pallars Jussà,252347,Tremp,Pallars Jussà,False,False
+Sant Cebrià De Vallalta,Maresme,082037,Sant Cebrià de Vallalta,Maresme,False,False
+Gósol,Berguedà,251001,Gósol,Berguedà,False,False
+Canovelles,Vallès Oriental,080410,Canovelles,Vallès Oriental,False,False
+Passanant I Belltall,Conca de Barberà,431016,Passanant i Belltall,Conca de Barberà,False,False
+Palol De Revardit,Pla de l'Estany,171236,Palol de Revardit,Pla de l'Estany,False,False
+"Montmell, El",Baix Penedès,430901,"Montmell, el",Baix Penedès,False,False
+Alp,Cerdanya,170062,Alp,Cerdanya,False,False
+Sant Julià De Ramis,Gironès,171693,Sant Julià de Ramis,Gironès,False,False
+"Garriga, La",Vallès Oriental,080885,"Garriga, la",Vallès Oriental,False,False
+Sant Hipòlit De Voltregà,Osona,082153,Sant Hipòlit de Voltregà,Osona,False,False
+Farrera,Pallars Sobirà,250899,Farrera,Pallars Sobirà,False,False
+Roda De Barà,Tarragonès,431310,Roda de Berà,Tarragonès,True,False
+Isona I Conca Dellà,Pallars Jussà,251155,Isona i Conca Dellà,Pallars Jussà,False,False
+Piera,Anoia,081614,Piera,Anoia,False,False
+"Pinell De Brai, El",Terra Alta,431068,"Pinell de Brai, el",Terra Alta,False,False
+Vilobí Del Penedès,Alt Penedès,083041,Vilobí del Penedès,Alt Penedès,False,False
+Santa Coloma De Queralt,Conca de Barberà,431397,Santa Coloma de Queralt,Conca de Barberà,False,False
+Xerta,Baix Ebre,430521,Xerta,Baix Ebre,False,False
+Tordera,Maresme,082845,Tordera,Maresme,False,False
+Gironella,Berguedà,080924,Gironella,Berguedà,False,False
+Copons,Anoia,080713,Copons,Anoia,False,False
+"Perelló, El",Baix Ebre,431042,"Perelló, el",Baix Ebre,False,False
+Puigpelat,Alt Camp,431191,Puigpelat,Alt Camp,False,False
+Calonge,Baix Empordà,170340,Calonge i Sant Antoni,Baix Empordà,True,False
+"Roca Del Vallès, La",Vallès Oriental,081810,"Roca del Vallès, la",Vallès Oriental,False,False
+"Argentera, L'",Baix Camp,430173,"Argentera, l'",Baix Camp,False,False
+Perafort,Tarragonès,431037,Perafort,Tarragonès,False,False
+"Torre De L'Espanyol, La",Ribera d'Ebre,431520,"Torre de l'Espanyol, la",Ribera d'Ebre,False,False
+Bellmunt Del Priorat,Priorat,430234,Bellmunt del Priorat,Priorat,False,False
+Roquetes,Baix Ebre,431331,Roquetes,Baix Ebre,False,False
+Sort,Pallars Sobirà,252094,Sort,Pallars Sobirà,False,False
+Premià De Dalt,Maresme,082303,Premià de Dalt,Maresme,False,False
+Molins De Rei,Baix Llobregat,081234,Molins de Rei,Baix Llobregat,False,False
+Besalú,Garrotxa,170195,Besalú,Garrotxa,False,False
+Polinyà,Vallès Occidental,081672,Polinyà,Vallès Occidental,False,False
+"Pobla De Montornès, La",Tarragonès,431114,"Pobla de Montornès, la",Tarragonès,False,False
+Parets Del Vallès,Vallès Oriental,081593,Parets del Vallès,Vallès Oriental,False,False
+Palafolls,Maresme,081555,Palafolls,Maresme,False,False
+Cassà De La Selva,Gironès,170448,Cassà de la Selva,Gironès,False,False
+Torredembarra,Tarragonès,431536,Torredembarra,Tarragonès,False,False
+Alpicat,Segrià,250236,Alpicat,Segrià,False,False
+Montellà I Martinet,Cerdanya,251399,Montellà i Martinet,Cerdanya,False,False
+Centelles,Osona,080673,Centelles,Osona,False,False
+Santa Maria De Miralles,Anoia,082573,Santa Maria de Miralles,Anoia,False,False
+Tona,Osona,082830,Tona,Osona,False,False
+Vilalba Dels Arcs,Terra Alta,431750,Vilalba dels Arcs,Terra Alta,False,False
+"Ampolla, L'",Baix Ebre,439060,"Ampolla, l'",Baix Ebre,False,False
+Folgueroles,Osona,080832,Folgueroles,Osona,False,False
+Ripoll,Ripollès,171479,Ripoll,Ripollès,False,False
+Arbúcies,Selva,170097,Arbúcies,Selva,False,False
+Bordils,Gironès,170255,Bordils,Gironès,False,False
+"Llagosta, La",Vallès Oriental,081056,"Llagosta, la",Vallès Oriental,False,False
+Sant Martí De Tous,Anoia,082264,Sant Martí de Tous,Anoia,False,False
+Artesa De Segre,Noguera,250349,Artesa de Segre,Noguera,False,False
+Gurb,Osona,081000,Gurb,Osona,False,False
+Sant Esteve De Palautordera,Vallès Oriental,082074,Sant Esteve de Palautordera,Vallès Oriental,False,False
+Canet De Mar,Maresme,080403,Canet de Mar,Maresme,False,False
+Teià,Maresme,082819,Teià,Maresme,False,False
+Seva,Osona,082690,Seva,Osona,False,False
+Tivenys,Baix Ebre,431495,Tivenys,Baix Ebre,False,False
+Sant Celoni,Vallès Oriental,082021,Sant Celoni,Vallès Oriental,False,False
+Salou,Tarragonès,439057,Salou,Tarragonès,False,False
+Torres De Segre,Segrià,252326,Torres de Segre,Segrià,False,False
+Santa Eulàlia De Riuprimer,Osona,082476,Santa Eulàlia de Riuprimer,Osona,False,False
+Abrera,Baix Llobregat,080018,Abrera,Baix Llobregat,False,False
+Bellvei,Baix Penedès,430249,Bellvei,Baix Penedès,False,False
+Malgrat De Mar,Maresme,081108,Malgrat de Mar,Maresme,False,False
+Vilassar De Dalt,Maresme,082140,Vilassar de Dalt,Maresme,False,False
+Sant Joan De Vilatorrada,Bages,082188,Sant Joan de Vilatorrada,Bages,False,False
+Celrà,Gironès,170499,Celrà,Gironès,False,False
+"Masies De Voltregà, Les",Osona,081173,"Masies de Voltregà, les",Osona,False,False
+Bell-Lloc D'Urgell,Pla d'Urgell,250485,Bell-lloc d'Urgell,Pla d'Urgell,False,False
+Llançà,Alt Empordà,170926,Llançà,Alt Empordà,False,False
+Vidreres,Selva,172137,Vidreres,Selva,False,False
+Castellbell I El Vilar,Bages,080538,Castellbell i el Vilar,Bages,False,False
+Castellar De N'Hug,Berguedà,080522,Castellar de n'Hug,Berguedà,False,False
+Sant Vicenç Dels Horts,Baix Llobregat,082634,Sant Vicenç dels Horts,Baix Llobregat,False,False
+Alfarràs,Segrià,250138,Alfarràs,Segrià,False,False
+Calders,Bages,080348,Calders,Moianès,False,True
+"Hostalets De Pierola, Els",Anoia,081629,"Hostalets de Pierola, els",Anoia,False,False
+Torà,Segarra,252234,Torà,Solsonès,False,True
+Sant Quintí De Mediona,Alt Penedès,082362,Sant Quintí de Mediona,Alt Penedès,False,False
+Albatàrrec,Segrià,250077,Albatàrrec,Segrià,False,False
+Camarles,Baix Ebre,439039,Camarles,Baix Ebre,False,False
+Puigcerdà,Cerdanya,171411,Puigcerdà,Cerdanya,False,False
+Cabrera De Mar,Maresme,080291,Cabrera de Mar,Maresme,False,False
+Dosrius,Maresme,080752,Dosrius,Maresme,False,False
+Vinyols I Els Arcs,Baix Camp,431785,Vinyols i els Arcs,Baix Camp,False,False
+Sant Llorenç Savall,Vallès Occidental,082233,Sant Llorenç Savall,Vallès Occidental,False,False
+Arbeca,Garrigues,250292,Arbeca,Garrigues,False,False
+"Catllar, El",Tarragonès,430430,"Catllar, el",Tarragonès,False,False
+Mura,Bages,081398,Mura,Bages,False,False
+"Saus, Camallera I Llampaies",Alt Empordà,171870,"Saus, Camallera i Llampaies",Alt Empordà,False,False
+Alpens,Osona,080044,Alpens,Lluçanès,False,True
+Santa Maria De Palautordera,Vallès Oriental,082592,Santa Maria de Palautordera,Vallès Oriental,False,False
+Santa Bàrbara,Montsià,431384,Santa Bàrbara,Montsià,False,False
+Corbera De Llobregat,Baix Llobregat,080728,Corbera de Llobregat,Baix Llobregat,False,False
+Flix,Ribera d'Ebre,430607,Flix,Ribera d'Ebre,False,False
+Alcover,Alt Camp,430056,Alcover,Alt Camp,False,False
+Montblanc,Conca de Barberà,430862,Montblanc,Conca de Barberà,False,False
+Mont-Ras,Baix Empordà,171100,Mont-ras,Baix Empordà,False,False
+"Borges Del Camp, Les",Baix Camp,430311,"Borges del Camp, les",Baix Camp,False,False
+"Bisbal Del Penedès, La",Baix Penedès,430287,"Bisbal del Penedès, la",Baix Penedès,False,False
+Bellvís,Pla d'Urgell,250523,Bellvís,Pla d'Urgell,False,False
+Canet D'Adri,Gironès,170405,Canet d'Adri,Gironès,False,False
+Maldà,Urgell,251305,Maldà,Urgell,False,False
+Regencós,Baix Empordà,171447,Regencós,Baix Empordà,False,False
+Castellbisbal,Vallès Occidental,080543,Castellbisbal,Vallès Occidental,False,False
+Alguaire,Segrià,250169,Alguaire,Segrià,False,False
+Vallmoll,Alt Camp,431606,Vallmoll,Alt Camp,False,False
+Ribes De Freser,Ripollès,171450,Ribes de Freser,Ripollès,False,False
+Saldes,Berguedà,081901,Saldes,Berguedà,False,False
+Llavorsí,Pallars Sobirà,251266,Llavorsí,Pallars Sobirà,False,False
+Golmés,Pla d'Urgell,250997,Golmés,Pla d'Urgell,False,False
+Caseres,Terra Alta,430419,Caseres,Terra Alta,False,False
+"Masroig, El",Priorat,430825,"Masroig, el",Priorat,False,False
+"Arboç, L'",Baix Penedès,430167,"Arboç, l'",Baix Penedès,False,False
+Montmeló,Vallès Oriental,081350,Montmeló,Vallès Oriental,False,False
+Porqueres,Pla de l'Estany,171371,Porqueres,Pla de l'Estany,False,False
+"Masies De Roda, Les",Osona,081167,"Masies de Roda, les",Osona,False,False
+Jafre,Baix Empordà,170852,Jafre,Baix Empordà,False,False
+Almoster,Baix Camp,430115,Almoster,Baix Camp,False,False
+Juneda,Garrigues,251193,Juneda,Garrigues,False,False
+Vila-Sana,Pla d'Urgell,252521,Vila-sana,Pla d'Urgell,False,False
+Linyola,Pla d'Urgell,251229,Linyola,Pla d'Urgell,False,False
+"Torre De Cabdella, La",Pallars Jussà,252271,"Torre de Cabdella, la",Pallars Jussà,False,False
+Josa I Tuixén,Alt Urgell,259101,Josa i Tuixén,Alt Urgell,False,False
+Castell-Platja D'Aro,Baix Empordà,170486,"Castell d'Aro, Platja d'Aro i s'Agaró",Baix Empordà,True,False
+Sant Feliu De Guíxols,Baix Empordà,171609,Sant Feliu de Guíxols,Baix Empordà,False,False
+Sant Andreu De Llavaneres,Maresme,081976,Sant Andreu de Llavaneres,Maresme,False,False
+Vielha E Mijaran,Val d'Aran,252430,Vielha e Mijaran,Aran,False,True
+"Seu D'Urgell, La",Alt Urgell,252038,"Seu d'Urgell, la",Alt Urgell,False,False
+Moià,Bages,081385,Moià,Moianès,False,True
+Sant Vicenç De Castellet,Bages,082628,Sant Vicenç de Castellet,Bages,False,False
+Vilanova Del Vallès,Vallès Oriental,089024,Vilanova del Vallès,Vallès Oriental,False,False
+Santpedor,Bages,081923,Santpedor,Bages,False,False
+Vinebre,Ribera d'Ebre,431779,Vinebre,Ribera d'Ebre,False,False
+Santa Coloma De Cervelló,Baix Llobregat,082444,Santa Coloma de Cervelló,Baix Llobregat,False,False
+Vilamalla,Alt Empordà,172266,Vilamalla,Alt Empordà,False,False
+Cornellà Del Terri,Pla de l'Estany,170561,Cornellà del Terri,Pla de l'Estany,False,False
+Falset,Priorat,430555,Falset,Priorat,False,False
+Sant Pere De Vilamajor,Vallès Oriental,082346,Sant Pere de Vilamajor,Vallès Oriental,False,False
+Aiguaviva,Gironès,170025,Aiguaviva,Gironès,False,False
+Sora,Osona,082726,Sora,Osona,False,False
+Sant Pau De Segúries,Ripollès,171772,Sant Pau de Segúries,Ripollès,False,False
+Artesa De Lleida,Segrià,250334,Artesa de Lleida,Segrià,False,False
+Albinyana,Baix Penedès,430022,Albinyana,Baix Penedès,False,False
+Avinyonet Del Penedès,Alt Penedès,080137,Avinyonet del Penedès,Alt Penedès,False,False
+Vilafant,Alt Empordà,172214,Vilafant,Alt Empordà,False,False
+Vandellòs I L'Hospitalet De L'Infant,Baix Camp,431628,Vandellòs i l'Hospitalet de l'Infant,Baix Camp,False,False
+Montgai,Noguera,251386,Montgai,Noguera,False,False
+Lliçà De Vall,Vallès Oriental,081081,Lliçà de Vall,Vallès Oriental,False,False
+Castellolí,Anoia,080636,Castellolí,Anoia,False,False
+Masquefa,Anoia,081192,Masquefa,Anoia,False,False
+Sant Hilari Sacalm,Selva,171642,Sant Hilari Sacalm,Selva,False,False
+"Espluga Calba, L'",Garrigues,250812,"Espluga Calba, l'",Garrigues,False,False
+Puigdàlber,Alt Penedès,081748,Puigdàlber,Alt Penedès,False,False
+Sant Fost De Campsentelles,Vallès Oriental,082093,Sant Fost de Campsentelles,Vallès Oriental,False,False
+Bàscara,Alt Empordà,170160,Bàscara,Alt Empordà,False,False
+Sant Pere De Riudebitlles,Alt Penedès,082325,Sant Pere de Riudebitlles,Alt Penedès,False,False
+Castellet I La Gornal,Alt Penedès,080581,Castellet i la Gornal,Alt Penedès,False,False
+"Papiol, El",Baix Llobregat,081580,"Papiol, el",Baix Llobregat,False,False
+Riudarenes,Selva,171485,Riudarenes,Selva,False,False
+"Cabanyes, Les",Alt Penedès,080272,"Cabanyes, les",Alt Penedès,False,False
+Pradell De La Teixeta,Priorat,431153,Pradell de la Teixeta,Priorat,False,False
+Os De Balaguer,Noguera,251569,Os de Balaguer,Noguera,False,False
+Arnes,Terra Alta,430189,Arnes,Terra Alta,False,False
+Serra De Daró,Baix Empordà,171910,Serra de Daró,Baix Empordà,False,False
+Bagà,Berguedà,080168,Bagà,Berguedà,False,False
+Pinell De Solsonès,Solsonès,251667,Pinell de Solsonès,Solsonès,False,False
+Alt Àneu,Pallars Sobirà,250241,Alt Àneu,Pallars Sobirà,False,False
+Bràfim,Alt Camp,430347,Bràfim,Alt Camp,False,False
+"Pont De Vilomara I Rocafort, El",Bages,081825,"Pont de Vilomara i Rocafort, el",Bages,False,False
+Alcoletge,Segrià,250122,Alcoletge,Segrià,False,False
+Ventalló,Alt Empordà,172109,Ventalló,Alt Empordà,False,False
+Vilademuls,Pla de l'Estany,172180,Vilademuls,Pla de l'Estany,False,False
+"Borges Blanques, Les",Garrigues,250582,"Borges Blanques, les",Garrigues,False,False
+Torrelavit,Alt Penedès,082877,Torrelavit,Alt Penedès,False,False
+Sant Joan Les Fonts,Garrotxa,171851,Sant Joan les Fonts,Garrotxa,False,False
+"Fatarella, La",Terra Alta,430568,"Fatarella, la",Terra Alta,False,False
+Vallgorguina,Vallès Oriental,082943,Vallgorguina,Vallès Oriental,False,False
+"Torre De Claramunt, La",Anoia,082861,"Torre de Claramunt, la",Anoia,False,False
+Sant Antoni De Vilamajor,Vallès Oriental,081982,Sant Antoni de Vilamajor,Vallès Oriental,False,False
+Sobremunt,Osona,082711,Sobremunt,Lluçanès,False,True
+Castellví De La Marca,Alt Penedès,080654,Castellví de la Marca,Alt Penedès,False,False
+Begues,Baix Llobregat,080207,Begues,Baix Llobregat,False,False
+Sant Feliu De Buixalleu,Selva,171595,Sant Feliu de Buixalleu,Selva,False,False
+Sant Martí De Centelles,Osona,082248,Sant Martí de Centelles,Osona,False,False
+Verdú,Urgell,252424,Verdú,Urgell,False,False
+Sant Feliu De Pallerols,Garrotxa,171616,Sant Feliu de Pallerols,Garrotxa,False,False
+Camprodon,Ripollès,170391,Camprodon,Ripollès,False,False
+Balenyà,Osona,080174,Balenyà,Osona,False,False
+Bonastre,Baix Penedès,430304,Bonastre,Baix Penedès,False,False
+Puig-Reig,Berguedà,081751,Puig-reig,Berguedà,False,False
+Begur,Baix Empordà,170139,Begur,Baix Empordà,False,False
+Santa Maria De Martorelles,Vallès Oriental,082567,Santa Maria de Martorelles,Vallès Oriental,False,False
+"Pobla De Massaluca, La",Terra Alta,431107,"Pobla de Massaluca, la",Terra Alta,False,False
+Mieres,Garrotxa,171058,Mieres,Garrotxa,False,False
+Olèrdola,Alt Penedès,081458,Olèrdola,Alt Penedès,False,False
+Verges,Baix Empordà,172116,Verges,Baix Empordà,False,False
+"Secuita, La",Tarragonès,431444,"Secuita, la",Tarragonès,False,False
+Montbrió Del Camp,Baix Camp,430884,Montbrió del Camp,Baix Camp,False,False
+Caldes De Malavella,Selva,170335,Caldes de Malavella,Selva,False,False
+Sils,Selva,171931,Sils,Selva,False,False
+Vall De Cardós,Pallars Sobirà,259010,Vall de Cardós,Pallars Sobirà,False,False
+Súria,Bages,082747,Súria,Bages,False,False
+"Pont D'Armentera, El",Alt Camp,431135,"Pont d'Armentera, el",Alt Camp,False,False
+Sant Sadurní D'Anoia,Alt Penedès,082401,Sant Sadurní d'Anoia,Alt Penedès,False,False
+Sant Llorenç D'Hortons,Alt Penedès,082227,Sant Llorenç d'Hortons,Alt Penedès,False,False
+Belianes,Urgell,250463,Belianes,Urgell,False,False
+Hostalric,Selva,170834,Hostalric,Selva,False,False
+Sales De Llierca,Garrotxa,171544,Sales de Llierca,Garrotxa,False,False
+Castellfollit Del Boix,Bages,080594,Castellfollit del Boix,Bages,False,False
+Prats I Sansor,Cerdanya,251752,Prats i Sansor,Cerdanya,False,False
+Sant Cugat Sesgarrigues,Alt Penedès,082068,Sant Cugat Sesgarrigues,Alt Penedès,False,False
+Anglesola,Urgell,250273,Anglesola,Urgell,False,False
+Sant Pere Pescador,Alt Empordà,171788,Sant Pere Pescador,Alt Empordà,False,False
+Òrrius,Maresme,081537,Òrrius,Maresme,False,False
+Vilanova De Bellpuig,Pla d'Urgell,252483,Vilanova de Bellpuig,Pla d'Urgell,False,False
+Fígols,Berguedà,080804,Fígols,Berguedà,False,False
+Taradell,Osona,082785,Taradell,Osona,False,False
+Preixana,Urgell,251765,Preixana,Urgell,False,False
+"Vall De Boí, La",Alta Ribagorça,250432,"Vall de Boí, la",Alta Ribagorça,False,False
+Santa Pau,Garrotxa,171848,Santa Pau,Garrotxa,False,False
+"Vansa I Fórnols, La",Alt Urgell,259097,"Vansa i Fórnols, la",Alt Urgell,False,False
+"Pont De Suert, El",Alta Ribagorça,251734,"Pont de Suert, el",Alta Ribagorça,False,False
+Aitona,Segrià,250387,Aitona,Segrià,False,False
+Castellfollit De La Roca,Garrotxa,170464,Castellfollit de la Roca,Garrotxa,False,False
+"Omellons, Els",Garrigues,251538,"Omellons, els",Garrigues,False,False
+Santa Eugènia De Berga,Osona,082460,Santa Eugènia de Berga,Osona,False,False
+Castellterçol,Vallès Oriental,080641,Castellterçol,Moianès,False,True
+Callús,Bages,080386,Callús,Bages,False,False
+Maçanet De La Selva,Selva,171030,Maçanet de la Selva,Selva,False,False
+Granera,Vallès Oriental,080958,Granera,Moianès,False,True
+Roses,Alt Empordà,171523,Roses,Alt Empordà,False,False
+Godall,Montsià,430688,Godall,Montsià,False,False
+"Pobla De Segur, La",Pallars Jussà,251713,"Pobla de Segur, la",Pallars Jussà,False,False
+Sant Martí De Llémena,Gironès,171729,Sant Martí de Llémena,Gironès,False,False
+Gelida,Alt Penedès,080919,Gelida,Alt Penedès,False,False
+Sant Llorenç De La Muga,Alt Empordà,171714,Sant Llorenç de la Muga,Alt Empordà,False,False

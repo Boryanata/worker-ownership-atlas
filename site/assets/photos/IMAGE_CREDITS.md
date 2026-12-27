@@ -1,0 +1,4 @@
+# Visual credits
+- courier.png: user-supplied geometric monochrome courier image, received December 25, 2026; conceptual imagery, not a photograph of an identified cooperative or worker.
+- sector-studies.png and services.webp, industry.webp, construction.webp, agriculture.webp: AI-generated monochrome illustrative studies created for this project on December 25, 2026. The four WebP images are crops from the original study. They do not document actual cooperatives or historical events.
+- Design inspiration: architectural photomontage by Marshall Brown, Revue Faire no. 38, and the Barcelona map in Sustainability 14(20), 13652 (2022), https://www.mdpi.com/2071-1050/14/20/13652. The photographic compositions and maps in this website are original layouts drawing on these visual principles, rather than reproductions of the reference images.

@@ -1,0 +1,45 @@
+{
+  "all_register_records": 4904,
+  "worker_cooperative_records": 3654,
+  "included_classes": {
+    "Treball associat": 3591,
+    "Ensenyament - Treball associat": 48,
+    "Treball associat - Transports": 14,
+    "Treball associat - Artesans": 1
+  },
+  "excluded_integral_consumer_user_and_worker_cooperatives": 13,
+  "municipalities_with_records": 451,
+  "boundary_municipalities": 947,
+  "municipalities_without_selected_records": 496,
+  "Barcelona_records": 928,
+  "other_municipalities_records": 2726,
+  "unmatched_worker_cooperative_records": 0,
+  "missing_cif": 1,
+  "duplicate_cif_rows": 2,
+  "unique_nonmissing_cif": 3652,
+  "sector_counts": {
+    "SERVEIS": 2553,
+    "INDÚSTRIA": 513,
+    "CONSTRUCCIÓ": 486,
+    "AGRICULTURA": 102
+  },
+  "manual_aliases": {
+    "Bigues I Riells": "080235",
+    "Palamós": "171181",
+    "Sant Carles De La Ràpita": "431362",
+    "Roda De Barà": "431310",
+    "Calonge": "170340",
+    "Castell-Platja D'Aro": "170486"
+  },
+  "registration_cohorts": {
+    "1940": 1,
+    "1950": 3,
+    "1960": 7,
+    "1970": 36,
+    "1980": 251,
+    "1990": 806,
+    "2000": 848,
+    "2010": 973,
+    "2020": 729
+  }
+}
